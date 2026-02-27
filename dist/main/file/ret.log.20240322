@@ -1,0 +1,6 @@
+[2024-03-22 22:34:18,370]-main.py-244:程序开始执行
+[2024-03-22 22:46:35,814]-main.py-244:程序开始执行
+[2024-03-22 22:50:12,137]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-03-22 22:50:12,138]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-03-22 22:50:18,735]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-03-22 22:50:18,737]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

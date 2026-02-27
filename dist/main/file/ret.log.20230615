@@ -1,0 +1,260 @@
+[2023-06-11 09:06:06,117]-main.py-18:程序开始执行
+[2023-06-11 09:07:56,086]-main.py-18:程序开始执行
+[2023-06-11 09:08:14,469]-main.py-87:点击识别,开始识别...
+[2023-06-11 09:08:15,220]-main.py-90:识别车牌信息：贵C797J2
+[2023-06-11 17:44:15,978]-main.py-17:程序开始执行
+[2023-06-11 17:44:41,829]-main.py-18:程序开始执行
+[2023-06-11 17:46:02,495]-main.py-19:程序开始执行
+[2023-06-11 17:54:11,052]-main.py-23:程序开始执行
+[2023-06-11 17:54:33,507]-main.py-23:程序开始执行
+[2023-06-11 17:55:07,867]-main.py-23:程序开始执行
+[2023-06-11 17:55:17,626]-main.py-23:程序开始执行
+[2023-06-11 17:56:25,432]-main.py-23:程序开始执行
+[2023-06-11 17:56:46,517]-main.py-23:程序开始执行
+[2023-06-11 17:57:20,013]-main.py-23:程序开始执行
+[2023-06-11 17:58:41,594]-main.py-23:程序开始执行
+[2023-06-11 18:00:50,126]-main.py-23:程序开始执行
+[2023-06-11 18:05:04,079]-main.py-23:程序开始执行
+[2023-06-11 18:05:16,484]-main.py-23:程序开始执行
+[2023-06-11 18:05:30,488]-main.py-23:程序开始执行
+[2023-06-11 18:38:33,488]-main.py-23:程序开始执行
+[2023-06-11 18:38:45,248]-main.py-23:程序开始执行
+[2023-06-11 18:41:00,067]-main.py-23:程序开始执行
+[2023-06-12 08:11:57,307]-main.py-23:程序开始执行
+[2023-06-12 08:31:29,163]-main.py-23:程序开始执行
+[2023-06-12 08:34:31,128]-main.py-23:程序开始执行
+[2023-06-12 08:44:23,512]-main.py-23:程序开始执行
+[2023-06-12 08:47:56,332]-main.py-23:程序开始执行
+[2023-06-12 08:49:19,283]-main.py-23:程序开始执行
+[2023-06-12 10:18:52,633]-main.py-23:程序开始执行
+[2023-06-13 08:40:41,086]-main.py-23:程序开始执行
+[2023-06-13 08:41:42,868]-main.py-27:程序开始执行
+[2023-06-13 08:42:20,745]-main.py-242:点击识别,开始识别...
+[2023-06-13 08:42:21,862]-main.py-245:识别车牌信息：粤B6W3Q8
+[2023-06-13 08:43:47,235]-main.py-27:程序开始执行
+[2023-06-13 08:44:06,274]-main.py-245:点击识别,开始识别...
+[2023-06-13 08:44:06,979]-main.py-248:识别车牌信息：粤B6W3Q8
+[2023-06-13 08:45:17,878]-main.py-27:程序开始执行
+[2023-06-13 08:45:23,645]-main.py-245:点击识别,开始识别...
+[2023-06-13 08:45:24,363]-main.py-248:识别车牌信息：粤B6W3Q8
+[2023-06-13 08:54:01,043]-main.py-27:程序开始执行
+[2023-06-13 08:54:11,642]-main.py-245:点击识别,开始识别...
+[2023-06-13 08:54:12,477]-main.py-248:识别车牌信息：粤B6W308
+[2023-06-13 08:55:35,740]-main.py-27:程序开始执行
+[2023-06-13 08:55:43,702]-main.py-263:点击识别,开始识别...
+[2023-06-13 08:55:44,379]-main.py-266:识别车牌信息：京Q58A77
+[2023-06-13 08:55:58,798]-main.py-263:点击识别,开始识别...
+[2023-06-13 08:55:59,130]-main.py-266:识别车牌信息：冀C797J2
+[2023-06-13 08:56:04,121]-main.py-263:点击识别,开始识别...
+[2023-06-13 08:56:04,417]-main.py-266:识别车牌信息：豫CN6666
+[2023-06-13 08:57:55,943]-main.py-263:点击识别,开始识别...
+[2023-06-13 08:57:58,084]-main.py-266:识别车牌信息：京AF0008
+[2023-06-13 08:58:37,211]-main.py-263:点击识别,开始识别...
+[2023-06-13 08:58:38,205]-main.py-266:识别车牌信息：浙JE0S87
+[2023-06-13 11:29:15,346]-main.py-27:程序开始执行
+[2023-06-13 11:30:22,732]-main.py-263:点击识别,开始识别...
+[2023-06-13 11:30:23,446]-main.py-266:识别车牌信息：京AF0008
+[2023-06-13 11:31:51,072]-main.py-27:程序开始执行
+[2023-06-13 11:32:20,858]-main.py-263:点击识别,开始识别...
+[2023-06-13 11:32:21,486]-main.py-266:识别车牌信息：京Q58A77
+[2023-06-13 20:20:59,057]-main.py-28:程序开始执行
+[2023-06-13 20:24:35,107]-main.py-28:程序开始执行
+[2023-06-13 20:24:40,025]-main.py-305:点击识别,开始识别...
+[2023-06-13 20:25:44,101]-main.py-28:程序开始执行
+[2023-06-13 20:26:14,157]-main.py-28:程序开始执行
+[2023-06-13 20:26:44,001]-main.py-28:程序开始执行
+[2023-06-13 20:31:14,079]-main.py-28:程序开始执行
+[2023-06-13 20:49:14,206]-main.py-28:程序开始执行
+[2023-06-13 20:51:05,773]-main.py-215:程序开始执行
+[2023-06-13 20:57:52,949]-main.py-215:程序开始执行
+[2023-06-13 21:00:03,351]-main.py-215:程序开始执行
+[2023-06-13 21:10:00,293]-main.py-215:程序开始执行
+[2023-06-13 21:10:52,876]-main.py-215:程序开始执行
+[2023-06-13 21:11:11,950]-main.py-215:程序开始执行
+[2023-06-13 21:13:50,050]-main.py-215:程序开始执行
+[2023-06-13 21:29:28,605]-main.py-215:程序开始执行
+[2023-06-13 21:29:47,639]-main.py-215:程序开始执行
+[2023-06-13 21:30:53,314]-main.py-215:程序开始执行
+[2023-06-13 21:31:27,039]-main.py-215:程序开始执行
+[2023-06-13 21:33:06,692]-main.py-215:程序开始执行
+[2023-06-13 21:34:03,952]-main.py-215:程序开始执行
+[2023-06-13 21:34:39,869]-main.py-215:程序开始执行
+[2023-06-14 08:23:04,743]-main.py-215:程序开始执行
+[2023-06-14 09:40:23,589]-main.py-222:程序开始执行
+[2023-06-14 15:47:06,461]-main.py-222:程序开始执行
+[2023-06-14 15:47:40,071]-main.py-222:程序开始执行
+[2023-06-14 15:54:00,069]-main.py-222:程序开始执行
+[2023-06-14 15:54:37,721]-main.py-222:程序开始执行
+[2023-06-14 15:56:13,548]-main.py-222:程序开始执行
+[2023-06-14 15:57:09,071]-main.py-222:程序开始执行
+[2023-06-14 15:57:47,156]-main.py-222:程序开始执行
+[2023-06-14 16:02:29,007]-main.py-222:程序开始执行
+[2023-06-14 16:03:10,285]-main.py-222:程序开始执行
+[2023-06-14 16:06:09,959]-main.py-222:程序开始执行
+[2023-06-14 16:11:32,777]-main.py-222:程序开始执行
+[2023-06-14 16:12:05,386]-main.py-222:程序开始执行
+[2023-06-14 16:12:45,794]-main.py-222:程序开始执行
+[2023-06-14 16:14:51,188]-main.py-222:程序开始执行
+[2023-06-14 16:19:22,526]-main.py-223:程序开始执行
+[2023-06-14 16:20:06,434]-main.py-223:程序开始执行
+[2023-06-14 16:23:35,361]-main.py-223:程序开始执行
+[2023-06-14 16:24:00,713]-main.py-223:程序开始执行
+[2023-06-14 16:25:08,526]-main.py-223:程序开始执行
+[2023-06-14 16:25:40,163]-main.py-321:点击识别,开始识别...
+[2023-06-14 16:25:41,042]-main.py-324:识别车牌信息：京AF0088
+[2023-06-14 16:25:45,256]-main.py-321:点击识别,开始识别...
+[2023-06-14 16:25:45,538]-main.py-324:识别车牌信息：京AF0008
+[2023-06-14 16:25:55,401]-main.py-321:点击识别,开始识别...
+[2023-06-14 16:25:55,662]-main.py-324:识别车牌信息：京AF0008
+[2023-06-14 16:28:33,787]-main.py-223:程序开始执行
+[2023-06-14 16:28:42,809]-main.py-321:点击识别,开始识别...
+[2023-06-14 16:28:43,574]-main.py-324:识别车牌信息：浙JE0S87
+[2023-06-14 16:32:21,465]-main.py-223:程序开始执行
+[2023-06-14 16:32:39,952]-main.py-321:点击识别,开始识别...
+[2023-06-14 16:32:40,796]-main.py-324:识别车牌信息：浙JE0S87
+[2023-06-14 16:35:27,643]-main.py-223:程序开始执行
+[2023-06-14 16:35:29,964]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:35:29,966]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:37:11,197]-main.py-223:程序开始执行
+[2023-06-14 16:37:12,591]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:37:12,591]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:38:08,602]-main.py-223:程序开始执行
+[2023-06-14 16:38:10,075]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:38:10,076]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:40:34,296]-main.py-244:程序开始执行
+[2023-06-14 16:40:35,888]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:40:35,889]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:41:45,848]-main.py-244:程序开始执行
+[2023-06-14 16:41:47,184]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:41:47,185]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:44:45,870]-main.py-244:程序开始执行
+[2023-06-14 16:44:47,529]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:44:47,530]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:45:24,681]-main.py-244:程序开始执行
+[2023-06-14 16:45:26,284]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:45:26,285]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:29,294]-main.py-244:程序开始执行
+[2023-06-14 16:46:31,168]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:31,169]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:52,217]-main.py-244:程序开始执行
+[2023-06-14 16:46:53,985]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:53,986]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:57,132]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:46:57,132]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:18,659]-main.py-244:程序开始执行
+[2023-06-14 16:48:20,194]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:20,195]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:25,107]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:25,108]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:26,213]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:26,214]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:26,749]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:26,750]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:27,101]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:27,101]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:27,486]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:27,487]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:48,322]-main.py-244:程序开始执行
+[2023-06-14 16:48:50,008]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:48:50,009]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:49:05,104]-main.py-244:程序开始执行
+[2023-06-14 16:49:06,673]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:49:06,674]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:51:06,610]-main.py-244:程序开始执行
+[2023-06-14 16:51:08,505]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:51:08,506]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:53:39,854]-main.py-244:程序开始执行
+[2023-06-14 16:54:42,092]-main.py-244:程序开始执行
+[2023-06-14 16:54:45,641]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:54:45,641]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:55:19,991]-main.py-244:程序开始执行
+[2023-06-14 16:55:21,649]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:55:21,650]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:55:34,578]-main.py-244:程序开始执行
+[2023-06-14 16:55:36,104]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:55:36,104]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:55:48,778]-main.py-244:程序开始执行
+[2023-06-14 16:56:47,687]-main.py-244:程序开始执行
+[2023-06-14 16:57:26,598]-main.py-244:程序开始执行
+[2023-06-14 16:57:28,091]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:57:28,092]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:04,081]-main.py-244:程序开始执行
+[2023-06-14 16:58:05,645]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:05,646]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:25,377]-main.py-244:程序开始执行
+[2023-06-14 16:58:26,986]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:26,987]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:43,778]-main.py-244:程序开始执行
+[2023-06-14 16:58:45,204]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-14 16:58:45,205]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:23:13,574]-main.py-244:程序开始执行
+[2023-06-15 08:23:21,934]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:23:21,935]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:18,479]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:18,480]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:19,181]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:19,182]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:20,865]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:20,866]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:21,717]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:21,718]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:22,243]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:22,244]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:22,879]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:22,881]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:26,090]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:26,091]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:28,053]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:25:28,054]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:26:52,153]-main.py-244:程序开始执行
+[2023-06-15 08:32:35,460]-main.py-244:程序开始执行
+[2023-06-15 08:32:50,003]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:32:50,004]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:40:00,995]-main.py-244:程序开始执行
+[2023-06-15 08:40:03,745]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 08:40:03,746]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:45:25,916]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:45:25,920]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:45:30,084]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:45:30,085]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:34,953]-main.py-244:程序开始执行
+[2023-06-15 10:46:37,082]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:37,084]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:39,670]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:39,671]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:41,334]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:46:41,336]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:47:00,840]-main.py-244:程序开始执行
+[2023-06-15 10:47:03,483]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:47:03,484]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:48:15,277]-main.py-244:程序开始执行
+[2023-06-15 10:48:54,062]-main.py-244:程序开始执行
+[2023-06-15 10:49:10,955]-main.py-244:程序开始执行
+[2023-06-15 10:49:38,891]-main.py-244:程序开始执行
+[2023-06-15 10:49:40,538]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:49:40,539]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:04,643]-main.py-244:程序开始执行
+[2023-06-15 10:50:06,296]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:06,299]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:13,539]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:13,540]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:36,871]-main.py-244:程序开始执行
+[2023-06-15 10:50:39,003]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:39,004]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:53,977]-main.py-244:程序开始执行
+[2023-06-15 10:50:55,936]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:50:55,938]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:16,671]-main.py-244:程序开始执行
+[2023-06-15 10:51:18,668]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:18,670]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:33,132]-main.py-244:程序开始执行
+[2023-06-15 10:51:34,959]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:34,961]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:52,864]-main.py-244:程序开始执行
+[2023-06-15 10:51:54,540]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:51:54,541]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:52:39,730]-main.py-244:程序开始执行
+[2023-06-15 10:52:41,680]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:52:41,681]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:52:45,929]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2023-06-15 10:52:45,930]-category.py-218:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

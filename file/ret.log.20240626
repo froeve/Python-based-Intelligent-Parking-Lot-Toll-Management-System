@@ -1,0 +1,8 @@
+[2024-06-26 09:17:47,814]-main.py-246:程序开始执行
+[2024-06-26 09:18:47,059]-main.py-352:点击识别,开始识别...
+[2024-06-26 09:18:47,737]-main.py-355:识别车牌信息：川EX0111
+[2024-06-26 13:34:57,139]-main.py-246:程序开始执行
+[2024-06-26 13:36:29,121]-main.py-352:点击识别,开始识别...
+[2024-06-26 13:36:30,359]-main.py-355:识别车牌信息：川D88B88
+[2024-06-26 13:37:51,668]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-06-26 13:37:51,670]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

@@ -1,0 +1,20 @@
+[2024-06-15 15:46:34,959]-main.py-244:程序开始执行
+[2024-06-15 15:47:01,312]-main.py-244:程序开始执行
+[2024-06-15 15:47:19,755]-main.py-244:程序开始执行
+[2024-06-15 15:47:31,313]-main.py-244:程序开始执行
+[2024-06-15 15:54:00,260]-main.py-244:程序开始执行
+[2024-06-15 16:15:12,520]-main.py-244:程序开始执行
+[2024-06-15 16:15:18,752]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-06-15 16:15:18,754]-category.py-234:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+[2024-06-15 16:21:39,710]-main.py-246:程序开始执行
+[2024-06-15 16:22:38,485]-main.py-246:程序开始执行
+[2024-06-15 16:40:02,358]-main.py-246:程序开始执行
+[2024-06-15 17:28:10,984]-main.py-246:程序开始执行
+[2024-06-15 17:28:46,736]-main.py-352:点击识别,开始识别...
+[2024-06-15 17:28:48,060]-main.py-355:识别车牌信息：京N8P8F8
+[2024-06-15 17:29:03,759]-main.py-352:点击识别,开始识别...
+[2024-06-15 17:29:04,243]-main.py-355:识别车牌信息：粤A68688
+[2024-06-15 17:29:11,647]-main.py-352:点击识别,开始识别...
+[2024-06-15 17:29:12,124]-main.py-355:识别车牌信息：粤A68688
+[2024-06-15 17:29:12,748]-main.py-352:点击识别,开始识别...
+[2024-06-15 17:29:13,355]-main.py-355:识别车牌信息：粤A68688
